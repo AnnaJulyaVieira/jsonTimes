@@ -1,0 +1,132 @@
+[
+    {
+        "nome": "Vitor Roque",
+        "time": "Palmeiras",
+        "url": "https://www.sofascore.com/pt/football/player/vitor-roque/1150391#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/vitor-roque/1150391",
+        "partidas_ids": [
+            "13472756",
+            "14519719",
+            "13472728",
+            "14508122",
+            "13472709"
+        ]
+    },
+    {
+        "nome": "José López",
+        "time": "Palmeiras",
+        "url": "https://www.sofascore.com/pt/football/player/jose-lopez/1094179#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/jose-lopez/1094179",
+        "partidas_ids": [
+            "13472756",
+            "14519719",
+            "13472728",
+            "14508122",
+            "13472709"
+        ]
+    },
+     {
+        "nome": "Felipe Anderson",
+        "time": "Palmeiras",
+        "url": "https://www.sofascore.com/pt/football/player/felipe-anderson/152276#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/felipe-anderson/152276",
+        "partidas_ids": [
+           "13472756",
+            "14519719",
+            "13472728",
+            "14508122",
+            "13472709"
+        ]
+    },
+    {
+        "nome": "Andreas Pereira",
+        "time": "Palmeiras",
+        "url": "https://www.sofascore.com/pt/football/player/andreas-pereira/285949#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/andreas-pereira/285949",
+        "partidas_ids": [
+            "13472756",
+            "14519719",
+            "13472728",
+            "14508122",
+            "13472709"
+        ]
+    },
+    {
+        "nome": "Aníbal Moreno",
+        "time": "Palmeiras",
+        "url": "https://www.sofascore.com/pt/football/player/anibal-moreno/977677#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/anibal-moreno/977677",
+        "partidas_ids": [
+            "13472756",
+            "14519719",
+            "14508122",
+            "13472709",
+            "13472689"
+        ]
+    },
+    {
+        "nome": "Agustín Giay",
+        "time": "Palmeiras",
+        "url": "https://www.sofascore.com/pt/football/player/agustin-giay/1106603#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/agustin-giay/1106603",
+        "partidas_ids": [
+            "13472756",
+            "13472728",
+            "13472671",
+            "13966083",
+            "13472898"
+        ]
+    },
+    {
+        "nome": "Gustavo Gómez",
+        "time": "Palmeiras",
+        "url": "https://www.sofascore.com/pt/football/player/gustavo-gomez/220833#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/gustavo-gomez/220833",
+        "partidas_ids": [
+            "13472756",
+            "14519719",
+            "14508122",
+            "13472709",
+            "13472689"
+        ]
+    },
+    {
+        "nome": "Murilo",
+        "time": "Palmeiras",
+        "url": "https://www.sofascore.com/pt/football/player/ribeiro-da-silva-jemmes-bruno/1527129#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/ribeiro-da-silva-jemmes-bruno/1527129",
+        "partidas_ids": [
+            "13472756",
+            "14519719",
+            "14508122",
+            "13472709",
+            "13472689"
+        ]
+    },
+    {
+        "nome": "Joaquín Piquerez",
+        "time": "Palmeiras",
+        "url": "https://www.sofascore.com/pt/football/player/joaquin-piquerez/881110#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/joaquin-piquerez/881110",
+        "partidas_ids": [
+            "13472756",
+            "14519719",
+            "14508122",
+            "13472709",
+            "13472689"
+        ]
+    },
+     {
+        "nome": "Raphael Veiga",
+        "time": "Palmeiras",
+        "url": "https://www.sofascore.com/pt/football/player/joaquin-piquerez/881110#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/joaquin-piquerez/881110",
+        "partidas_ids": [
+            "13472728",
+            "14508122",
+            "13472709",
+            "13966041",
+            "13472882"
+        ]
+    }
+]

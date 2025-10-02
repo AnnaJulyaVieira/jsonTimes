@@ -1,0 +1,131 @@
+[
+      {
+        "nome": "Pedro Raul",
+        "time": "Ceará",
+        "url": "https://www.sofascore.com/pt/football/player/pedro-raul/866911#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/pedro-raul/866911",
+        "partidas_ids": [
+        "13472707",
+        "13472701",
+        "13472678",
+        "14302299",
+        "13472905"
+    ]
+    },
+    {
+        "nome": "Paulo Baya",
+        "time": "Ceará",
+        "url": "https://www.sofascore.com/pt/football/player/paulo-baya/1174206#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/paulo-baya/1174206",
+        "partidas_ids": [
+        "13472739",
+        "13472707",
+        "13472678",
+        "13472905"
+    ]
+    },
+    {
+        "nome": "Lourenço",
+        "time": "Ceará",
+        "url": "https://www.sofascore.com/pt/football/player/lourenco/879871#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/lourenco/879871",
+        "partidas_ids": [
+        "13472739",
+        "13472707",
+        "13472678",
+        "14302299",
+        "13472905"
+    ]
+    },
+    {
+        "nome": "Antonio Galeano",
+        "time": "Ceará",
+        "url": "https://www.sofascore.com/pt/football/player/antonio-galeano/883207#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/antonio-galeano/883207",
+        "partidas_ids": [
+        "",
+        "13472739",
+        "13472707",
+        "13472701",
+        "13472678"
+        
+    ]
+    },
+     {
+        "nome": "Dieguinho",
+        "time": "Ceará",
+        "url": "https://www.sofascore.com/pt/football/player/dieguinho/1016930#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/dieguinho/1016930",
+        "partidas_ids": [
+        "13472739",
+        "13472707",
+        "13472701",
+        "13472678",
+        "14302299"
+    ]
+    },
+    {
+        "nome": "Richardson",
+        "time": "Ceará",
+        "url": "https://www.sofascore.com/pt/football/player/richardson/870758#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/richardson/870758",
+        "partidas_ids": [
+        "13472707",
+        "13472701",
+        "13472678",
+        "14302299",
+        "13472905"
+    ]
+    },
+    {
+        "nome": "Matheus Bahia",
+        "time": "Ceará",
+        "url": "https://www.sofascore.com/pt/football/player/matheus-bahia/1047204#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/matheus-bahia/1047204",
+        "partidas_ids": [
+        "13472707",
+        "13472888",
+        "13472883",
+        "13472870",
+        "13472851"
+    ]
+    },
+    {
+        "nome": "Willian Machado",
+        "time": "Ceará",
+        "url": "https://www.sofascore.com/pt/football/player/willian-machado/925871#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/willian-machado/925871",
+        "partidas_ids": [
+        "13472739",
+        "13472707",
+        "13472678",
+        "14302299",
+        "13472905"
+    ]
+    },
+    {
+        "nome": "Marcos Victor",
+        "time": "Ceará",
+        "url": "https://www.sofascore.com/pt/football/player/marcos-victor/1174196#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/marcos-victor/1174196",
+        "partidas_ids": [
+        "13472707",
+        "13472701",
+        "13472905",
+        "13472870"
+    ]
+    },
+    {
+        "nome": "Fabiano Souza",
+        "time": "Ceará",
+        "url": "https://www.sofascore.com/pt/football/player/fabiano-silva/1130513#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/fabiano-silva/1130513",
+        "partidas_ids": [
+        "13472707",
+        "13472701",
+        "13472678",
+        "14302299",
+        "13472905"
+    ]
+    }
+]

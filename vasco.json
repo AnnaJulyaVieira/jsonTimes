@@ -1,0 +1,131 @@
+[
+        {
+        "nome": "Pablo Vegetti",
+        "time": "Vasco",
+        "url": "https://www.sofascore.com/pt/football/player/pablo-vegetti/583974#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/pablo-vegetti/583974",
+        "partidas_ids": [
+            "13472745",
+            "14543946",
+            "13472724",
+            "13472707",
+            "14415856"
+        ]
+    },
+    {
+        "nome": "Nuno Moreira",
+        "time": "Vasco",
+        "url": "https://www.sofascore.com/pt/football/player/nuno-moreira/851285#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/nuno-moreira/851285",
+        "partidas_ids": [
+            "13472745",
+            "14543946",
+            "13472724",
+            "13472707",
+            "14415856"
+        ]
+    },
+    {
+        "nome": "Philippe Coutinho",
+        "time": "Vasco",
+        "url": "https://www.sofascore.com/pt/football/player/philippe-coutinho/119159#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/philippe-coutinho/119159",
+        "partidas_ids": [
+            "13472745",
+            "14543946",
+            "13472724",
+            "13472707",
+            "14415856"
+        ]
+    },
+     {
+        "nome": "Rayan",
+        "time": "Vasco",
+        "url": "https://www.sofascore.com/pt/football/player/rayan/1464966#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/rayan/1464966",
+        "partidas_ids": [
+            "13472745",
+            "13472724",
+            "13472707",
+            "14415856",
+            "13472703"
+        ]
+    },
+    {
+        "nome": "Hugo Moura",
+        "time": "Vasco",
+        "url": "https://www.sofascore.com/pt/football/player/hugo-moura/973293#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/hugo-moura/973293",
+        "partidas_ids": [
+            "13472745",
+            "14543946",
+            "13472724",
+            "14415856",
+            "13472703"
+        ]
+    },
+    {
+        "nome": "Puma Rodríguez",
+        "time": "Vasco",
+        "url": "https://www.sofascore.com/pt/football/player/puma-rodriguez/877591#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/puma-rodriguez/877591",
+        "partidas_ids": [
+            "13472745",
+            "14543946",
+            "13472724",
+            "13472707",
+            "14415856"
+        ]
+    },
+     {
+        "nome": "Robert Renan",
+        "time": "Vasco",
+        "url": "https://www.sofascore.com/pt/football/player/robert-renan/1191278#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/robert-renan/1191278",
+        "partidas_ids": [
+            "13472745",
+            "13472724",
+            "13472707",
+            "14415856"
+        ]
+    },
+     {
+        "nome": "Paulo Henrique",
+        "time": "Vasco",
+        "url": "https://www.sofascore.com/pt/football/player/paulo-henrique/1021721#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/paulo-henrique/1021721",
+        "partidas_ids": [
+            "13472745",
+            "14543946",
+            "13472724",
+            "13472707",
+            "14415856"
+        ]
+    },
+    {
+        "nome": "Lucas Oliveira",
+        "time": "Vasco",
+        "url": "https://www.sofascore.com/pt/football/player/lucas-oliveira/867907#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/lucas-oliveira/867907",
+        "partidas_ids": [
+            "14543946",
+            "13472724",
+            "13472707",
+            "13472703",
+            "13472900"
+        ]
+    },
+    {
+        "nome": "Tchê Tchê",
+        "time": "Vasco",
+        "url": "https://www.sofascore.com/pt/football/player/tche-tche/840398#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/tche-tche/840398",
+        "partidas_ids": [
+            "14415856",
+            "13472670",
+            "14333880",
+            "13472900",
+            "13472887"
+        ]
+    }
+]

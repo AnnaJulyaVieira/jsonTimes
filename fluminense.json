@@ -1,0 +1,132 @@
+[
+    {
+        "nome": "Germán Cano",
+        "time": "Fluminense",
+        "url": "https://www.sofascore.com/pt/football/player/german-cano/33238#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/german-cano/33238",
+        "partidas_ids": [
+            "13472743",
+            "14249759",
+            "13472738",
+            "14249738",
+            "13472705"
+        ]
+    },
+    {
+        "nome": "Agustín Canobbio",
+        "time": "Fluminense",
+        "url": "https://www.sofascore.com/pt/football/player/agustin-canobbio/846413#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/agustin-canobbio/846413",
+        "partidas_ids": [
+            "13472743",
+            "14249759",
+            "13472738",
+            "14249738",
+            "14415849"
+        ]
+    },
+    {
+        "nome": "Luciano Acosta",
+        "time": "Fluminense",
+        "url": "https://www.sofascore.com/pt/football/player/luciano-acosta/548030#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/luciano-acosta/548030",
+        "partidas_ids": [
+            "13472743",
+            "14249759",
+            "14249738",
+            "13472705",
+            "14415849"
+        ]
+    },
+    {
+        "nome": "Kevin Serna",
+        "time": "Fluminense",
+        "url": "https://www.sofascore.com/pt/football/player/serna-kevin/981374#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/serna-kevin/981374",
+        "partidas_ids": [
+            "13472743",
+            "14249759",
+            "13472738",
+            "14249738",
+            "13472705"
+        ]
+    },
+    {
+        "nome": "Hércules",
+        "time": "Fluminense",
+        "url": "https://www.sofascore.com/pt/football/player/hercules/1104068#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/hercules/1104068",
+        "partidas_ids": [
+            "13472743",
+            "14249759",
+            "13472738",
+            "14249738",
+            "13472705"
+        ]
+    },
+    {
+        "nome": "Matheus Martinelli",
+        "time": "Fluminense",
+        "url": "https://www.sofascore.com/pt/football/player/martinelli-matheus/1067671#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/martinelli-matheus/1067671",
+        "partidas_ids": [
+            "13472743",
+            "14249759",
+            "14249738",
+            "14415849",
+            "13472691"
+        ]
+    },
+    {
+        "nome": "Renê",
+        "time": "Fluminense",
+        "url": "https://www.sofascore.com/pt/football/player/rene/243113#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/rene/243113",
+        "partidas_ids": [
+            "13472743",
+            "14249759",
+            "14249738",
+            "14415849",
+            "13472691"
+        ]
+    },
+    {
+        "nome": "Juan Freytes",
+        "time": "Fluminense",
+        "url": "https://www.sofascore.com/pt/football/player/juan-freytes/962187#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/juan-freytes/962187",
+        "partidas_ids": [
+            "13472743",
+            "14249759",
+            "14249738",
+            "14415849",
+            "13472691"
+        ]
+    },
+    {
+        "nome": "Ignácio",
+        "time": "Fluminense",
+        "url": "https://www.sofascore.com/pt/football/player/ignacio/958382#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/ignacio/958382",
+        "partidas_ids": [
+            "13472743",
+            "13472738",
+            "13472705",
+            "13472855",
+            "13472836"
+        ]
+    },
+    {
+        "nome": "Samuel Xavier",
+        "time": "Fluminense",
+        "url": "https://www.sofascore.com/pt/football/player/xavier-samuel/795773#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/xavier-samuel/795773",
+        "partidas_ids": [
+            "13472743",
+            "14249759",
+            "14415854",
+            "14249753",
+            "13472896"
+        ]
+    }
+]

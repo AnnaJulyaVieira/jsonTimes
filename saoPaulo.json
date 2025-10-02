@@ -1,0 +1,132 @@
+[
+     {
+        "nome": "Ferreira",
+        "time": "São Paulo",
+        "url": "https://www.sofascore.com/pt/football/player/ferreira/998499#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/ferreira/998499",
+        "partidas_ids": [
+        "14508113",
+        "13472730",
+        "14508112",
+        "13472695",
+        "13472673"
+    ]
+    },
+    {
+        "nome": "Luciano",
+        "time": "São Paulo",
+        "url": "https://www.sofascore.com/pt/football/player/luciano/282557#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/luciano/282557",
+       "partidas_ids": [
+        "14508113",
+        "13472730",
+        "14508112",
+        "13472695",
+        "13472673"
+    ]
+    },
+    {
+        "nome": "Rodriguinho",
+        "time": "São Paulo",
+        "url": "https://www.sofascore.com/pt/football/player/rodriguinho/1200730#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/rodriguinho/1200730",
+       "partidas_ids": [
+        "14508113",
+        "13472730",
+        "14508112",
+        "13472711",
+        "13472695"
+    ]
+    },
+    {
+        "nome": "Enzo Díaz",
+        "time": "São Paulo",
+        "url": "https://www.sofascore.com/pt/football/player/enzo-diaz/932937#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/enzo-diaz/932937",
+        "partidas_ids": [
+        "14508113",
+        "13472730",
+        "14508112",
+        "13472711",
+        "13472673"
+    ]
+    },
+    {
+        "nome": "Pablo Maia",
+        "time": "São Paulo",
+        "url": "https://www.sofascore.com/pt/football/player/pablo-maia/1120721#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/pablo-maia/1120721",
+        "partidas_ids": [
+        "14508113",
+        "14508112",
+        "13472711",
+        "13472695",
+        "13472673"
+    ]
+    },
+    {
+        "nome": "Damián Bobadilla",
+        "time": "São Paulo",
+        "url": "https://www.sofascore.com/pt/football/player/damian-bobadilla/1015261#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/damian-bobadilla/1015261",
+        "partidas_ids": [
+        "14508113",
+        "13472730",
+        "14508112",
+        "13472695",
+        "13472673"
+    ]
+    },
+    {
+        "nome": "Cédric Soares",
+        "time": "São Paulo",
+        "url": "https://www.sofascore.com/pt/football/player/cedric-soares/447603#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/cedric-soares/44760",
+        "partidas_ids": [
+        "14508112",
+        "13472711",
+        "13472695",
+        "13472673",
+        "13966084"
+    ]
+    },
+    {
+        "nome": "Sabino",
+        "time": "São Paulo",
+        "url": "https://www.sofascore.com/pt/football/player/sabino/975118#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/sabino/975118",
+        "partidas_ids": [
+        "14508113",
+        "13472730",
+        "13472711",
+        "13472695",
+        "13472673"
+    ]
+    },
+    {
+        "nome": "Robert Arboleda",
+        "time": "São Paulo",
+        "url": "https://www.sofascore.com/pt/football/player/robert-arboleda/338937#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/robert-arboleda/338937",
+        "partidas_ids": [
+        "14508113",
+        "14508112",
+        "13472711",
+        "13967349",
+        "13472881"
+    ]
+    },
+    {
+        "nome": "Alan Franco",
+        "time": "São Paulo",
+        "url": "https://www.sofascore.com/pt/football/player/alan-franco/875402#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/alan-franco/875402",
+        "partidas_ids": [
+        "14508113",
+        "14508112",
+        "13472711",
+        "13472695",
+        "13472673"
+    ]
+    }
+]

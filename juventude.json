@@ -1,0 +1,132 @@
+[
+    {
+        "nome": "Luan Freitas",
+        "time": "Juventude",
+        "url": "https://www.sofascore.com/pt/football/player/luan-freitas/986064#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/luan-freitas/986064",
+        "partidas_ids": [
+        "13472760",
+        "13472732",
+        "13472722",
+        "13472701",
+        "13472683"
+    ]
+    },
+    {
+        "nome": "Rodrigo Sam",
+        "time": "Juventude",
+        "url": "https://www.sofascore.com/pt/football/player/rodrigo-sam/794640#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/rodrigo-sam/794640",
+        "partidas_ids": [
+        "13472760",
+        "13472712",
+        "13473432",
+        "13473427",
+        "13473416"
+    ]
+    },
+    {
+        "nome": "Marcelo Hermes",
+        "time": "Juventude",
+        "url": "https://www.sofascore.com/pt/football/player/marcelo-hermes/783490#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/marcelo-hermes/783490",
+        "partidas_ids": [
+        "13472760",
+        "13472732",
+        "13472701",
+        "13472683",
+        "13472904"
+    ]
+    },
+     {
+        "nome": "Jádson",
+        "time": "Juventude",
+        "url": "https://www.sofascore.com/pt/football/player/jadson/243651#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/jadson/243651",
+        "partidas_ids": [
+        "13472732",
+        "13472722",
+        "13472701",
+        "13472683",
+        "14333880"
+    ]
+    },
+    {
+        "nome": "Lucas Fernandes",
+        "time": "Juventude",
+        "url": "https://www.sofascore.com/pt/football/player/lucas-fernandes/837871#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/lucas-fernandes/837871",
+        "partidas_ids": [
+        "13472760",
+        "13472732",
+        "13472722",
+        "13472872"
+    ]
+    },
+    {
+        "nome": "Luis Mandaca",
+        "time": "Juventude",
+        "url": "https://www.sofascore.com/pt/football/player/luis-mandaca/1116677#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/luis-mandaca/1116677",
+        "partidas_ids": [
+        "13472760",
+        "13472732",
+        "13472722",
+        "13472701",
+        "13472683"
+    ]
+    },
+    {
+        "nome": "Nenê",
+        "time": "Juventude",
+        "url": "https://www.sofascore.com/pt/football/player/nene/5672#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/nene/5672",
+        "partidas_ids": [
+        "13472760",
+        "13472722",
+        "13472683",
+        "14333880",
+        "13472904"
+    ]
+    },
+    {
+        "nome": "Igor Formiga",
+        "time": "Juventude",
+        "url": "https://www.sofascore.com/pt/football/player/igor-formiga/1009030#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/igor-formiga/1009030",
+        "partidas_ids": [
+        "13472760",
+        "13472732",
+        "13472722",
+        "13472701",
+        "14333880"
+    ]
+    },
+    {
+        "nome": "Reginaldo",
+        "time": "Juventude",
+        "url": "https://www.sofascore.com/pt/football/player/reginaldo/555456#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/reginaldo/555456",
+        "partidas_ids": [
+        "13472722",
+        "13472701",
+        "13472683",
+        "14333880",
+        "13472904"
+    ]
+    },
+    {
+        "nome": "Gilberto",
+        "time": "Juventude",
+        "url": "https://www.sofascore.com/pt/football/player/gilberto/158561#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/gilberto/158561",
+        "partidas_ids": [
+        "13472760",
+        "13472732",
+        "13472722",
+        "13472895",
+        "13472878"
+    ]
+    }
+    
+]

@@ -1,0 +1,132 @@
+[
+    {
+        "nome": "Samuel Lino",
+        "time": "Flamengo",
+        "url": "https://www.sofascore.com/pt/football/player/samuel-lino/874705#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/samuel-lino/874705",
+        "partidas_ids": [
+            "13472747",
+            "14508121",
+            "13472724",
+            "14508111",
+            "13472722"
+        ]
+    },
+    {
+        "nome": "Giorgian De Arrascaeta",
+        "time": "Flamengo",
+        "url": "https://www.sofascore.com/pt/football/player/giorgian-de-arrascaeta/333587#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/giorgian-de-arrascaeta/333587",
+        "partidas_ids": [
+            "13472747",
+            "14508121",
+            "13472724",
+            "14508111",
+            "13472722"
+        ]
+    },
+    {
+        "nome": "Pedro",
+        "time": "Flamengo",
+        "url": "https://www.sofascore.com/pt/football/player/pedro/840219#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/pedro/840219",
+        "partidas_ids": [
+            "14508121",
+            "13472724",
+            "14508111",
+            "13472722",
+            "13472686"
+        ]
+    },
+    {
+        "nome": "Saúl Ñíguez",
+        "time": "Flamengo",
+        "url": "https://www.sofascore.com/pt/football/player/saul-niguez/116955#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/saul-niguez/116955",
+        "partidas_ids": [
+            "13472747",
+            "14508121",
+            "13472724",
+            "14508111",
+            "13472722"
+        ]
+    },
+    {
+        "nome": "Jorginho",
+        "time": "Flamengo",
+        "url": "https://www.sofascore.com/pt/football/player/jorginho/132874#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/jorginho/132874",
+        "partidas_ids": [
+            "13472747",
+            "14508121",
+            "13472668",
+            "13966089",
+            "13472903"
+        ]
+    },
+    {
+        "nome": "Alex Sandro",
+        "time": "Flamengo",
+        "url": "https://www.sofascore.com/pt/football/player/alex-sandro/84854#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/alex-sandro/84854",
+        "partidas_ids": [
+            "13472747",
+            "14508121",
+            "13472668",
+            "13966089",
+            "13966072"
+        ]
+    },
+    {
+        "nome": "Guillermo Varela",
+        "time": "Flamengo",
+        "url": "https://www.sofascore.com/pt/football/player/guillermo-varela/311456#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/guillermo-varela/311456",
+        "partidas_ids": [
+            "14508121",
+            "14508111",
+            "13472686",
+            "13472668",
+            "13966089"
+        ]
+    },
+    {
+        "nome": "Danilo",
+        "time": "Flamengo",
+        "url": "https://www.sofascore.com/pt/football/player/danilo/1249922#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/danilo/124992",
+        "partidas_ids": [
+            "13472724",
+            "14508111",
+            "13472722",
+            "13472903",
+            "13472836"
+        ]
+    },
+    {
+        "nome": "Léo Ortiz",
+        "time": "Flamengo",
+        "url": "https://www.sofascore.com/pt/football/player/leo-ortiz/869643#details",
+        "url_principal": "https://www.sofascore.com/pt/football/player/leo-ortiz/869643",
+        "partidas_ids": [
+            "13472747",
+            "14508121",
+            "13472724",
+            "14508111",
+            "13472686"
+        ]
+    },
+    {
+        "nome": "Gonzalo Plata",
+        "time": "Flamengo",
+        "url": "https://www.sofascore.com/pt/football/player/gonzalo-plata/937937#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/gonzalo-plata/937937",
+        "partidas_ids": [
+            "13472747",
+            "14508121",
+            "13472724",
+            "14508111",
+            "13472722"
+        ]
+    }
+]

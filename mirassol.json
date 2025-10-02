@@ -1,0 +1,131 @@
+[
+    {"nome": "Gabriel",
+        "time": "Mirassol",
+        "url": "https://www.sofascore.com/pt/football/player/gabriel/243459#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/gabriel/243459",
+        "partidas_ids": [
+            "13472753",
+            "13472732",
+            "13472886",
+            "13472879",
+            "13472869"
+        ]
+    },
+    {
+        "nome": "Cristian Renato",
+        "time": "Mirassol",
+        "url": "https://www.sofascore.com/pt/football/player/cristian-renato/1148306#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/cristian-renato/1148306",
+        "partidas_ids": [
+            "13472753",
+            "13472732",
+            "14550035",
+            "13472717",
+            "13472693"
+        ]
+    },
+     {
+        "nome": "Carlos Eduardo",
+        "time": "Mirassol",
+        "url": "https://www.sofascore.com/pt/football/player/carlos-eduardo/795295#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/carlos-eduardo/795295",
+        "partidas_ids": [
+            "13472753",
+            "13472732",
+            "14550035",
+            "13472717",
+            "13472693"
+        ]
+    },
+    {
+        "nome": "Negueba",
+        "time": "Mirassol",
+        "url": "https://www.sofascore.com/pt/football/player/negueba/872007#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/negueba/872007",
+        "partidas_ids": [
+            "13472753",
+            "13472732",
+            "14550035",
+            "13472717",
+            "13472693"
+        ]
+    },
+    {
+        "nome": "Danielzinho",
+        "time": "Mirassol",
+        "url": "https://www.sofascore.com/pt/football/player/danielzinho/356514#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/danielzinho/356514",
+        "partidas_ids": [
+            "13472753",
+            "13472732",
+            "14550035",
+            "13472717",
+            "13472693"
+        ]
+    },
+    {
+        "nome": "Neto Moura",
+        "time": "Mirassol",
+        "url": "https://www.sofascore.com/pt/football/player/neto-moura/559034#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/neto-moura/559034",
+        "partidas_ids": [
+            "13472753",
+            "13472732",
+            "14550035",
+            "13472717",
+            "13472693"
+        ]
+    },
+    {
+        "nome": "Reinaldo",
+        "time": "Mirassol",
+        "url": "https://www.sofascore.com/pt/football/player/reinaldo/243109#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/reinaldo/243109",
+        "partidas_ids": [
+            "13472753",
+            "13472732",
+            "14550035",
+            "13472717",
+            "13472693"
+        ]
+    },
+    {
+        "nome": "Jemmes",
+        "time": "Mirassol",
+        "url": "https://www.sofascore.com/pt/football/player/ribeiro-da-silva-jemmes-bruno/1527129#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/ribeiro-da-silva-jemmes-bruno/1527129",
+        "partidas_ids": [
+            "13472753",
+            "13472732",
+            "14550035",
+            "13472717",
+            "13472693"
+        ]
+    },
+    {
+        "nome": "João Victor",
+        "time": "Mirassol",
+        "url": "https://www.sofascore.com/pt/football/player/joao-victor/863297#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/joao-victor/863297",
+        "partidas_ids": [
+            "13472753",
+            "14550035",
+            "13472717",
+            "13472693",
+            "13472682"
+        ]
+    },
+    {
+        "nome": "Lucas Ramon",
+        "time": "Mirassol",
+        "url": "https://www.sofascore.com/pt/football/player/lucas-ramon/797225#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/lucas-ramon/797225",
+        "partidas_ids": [
+            "13472753",
+            "13472732",
+            "14550035",
+            "13472717",
+            "13472693"
+        ]
+    }
+]

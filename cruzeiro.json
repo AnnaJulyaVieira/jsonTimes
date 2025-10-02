@@ -1,0 +1,132 @@
+[
+     {
+        "nome": "Kaio Jorge",
+        "time": "Cruzeiro",
+        "url": "https://www.sofascore.com/pt/football/player/kaio-jorge/954888#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/kaio-jorge/954888",
+        "partidas_ids": [
+            "13472745",
+            "13472734",
+            "13472718",
+            "14415848",
+            "13472695"
+        ]
+    },
+    {
+        "nome": "Matheus Pereira",
+        "time": "Cruzeiro",
+        "url": "https://www.sofascore.com/pt/football/player/matheus-pereira/377238#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/matheus-pereira/377238",
+        "partidas_ids": [
+            "13472745",
+            "13472734",
+            "13472718",
+            "14415848",
+            "13472695"
+        ]
+    },
+    {
+        "nome": "Wanderson",
+        "time": "Cruzeiro",
+        "url": "https://www.sofascore.com/pt/football/player/wanderson/247483#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/wanderson/247483",
+        "partidas_ids": [
+            "13472745",
+            "13472734",
+            "13472718",
+            "14415848",
+            "13472695"
+        ]
+    },
+    {
+        "nome": "Christian",
+        "time": "Cruzeiro",
+        "url": "https://www.sofascore.com/pt/football/player/christian/981733#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/christian/981733",
+        "partidas_ids": [
+            "13472745",
+            "13472734",
+            "13472718",
+            "14415848",
+            "14415853"
+        ]
+    },
+      {
+        "nome": "Lucas Romero",
+        "time": "Cruzeiro",
+        "url": "https://www.sofascore.com/pt/football/player/lucas-romero/263477#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/lucas-romero/263477",
+        "partidas_ids": [
+            "13472745",
+            "13472734",
+            "13472718",
+            "14415848",
+            "13472695"
+        ]
+    },
+    {
+        "nome": "Lucas Silva",
+        "time": "Cruzeiro",
+        "url": "https://www.sofascore.com/pt/football/player/lucas-silva/245159#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/lucas-silva/245159",
+        "partidas_ids": [
+            "13472745",
+            "13472734",
+            "14415848",
+            "13472695",
+            "14415853"
+        ]
+    },
+    {
+        "nome": "William",
+        "time": "Cruzeiro",
+        "url": "https://www.sofascore.com/pt/football/player/william/604274#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/william/604274",
+        "partidas_ids": [
+            "13472745",
+            "13472734",
+            "13472718",
+            "14415848",
+            "13472695"
+        ]
+    },
+    {
+        "nome": "Fabrício Bruno",
+        "time": "Cruzeiro",
+        "url": "https://www.sofascore.com/pt/football/player/fabricio-bruno/840220#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/fabricio-bruno/840220",
+        "partidas_ids": [
+            "13472745",
+            "13472734",
+            "13472718",
+            "14415848",
+            "13472695"
+        ]
+    },
+    {
+        "nome": "Kaiki",
+        "time": "Cruzeiro",
+        "url": "https://www.sofascore.com/pt/football/player/kaiki/1112484#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/kaiki/1112484",
+        "partidas_ids": [
+            "13472745",
+            "13472734",
+            "13472718",
+            "14415848",
+            "13472695"
+        ]
+    },
+    {
+        "nome": "Lucas Villalba",
+        "time": "Cruzeiro",
+        "url": "https://www.sofascore.com/pt/football/player/lucas-villalba/260077#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/lucas-villalba/260077",
+        "partidas_ids": [
+            "13472734",
+            "13472718",
+            "14415848",
+            "13472695",
+            "14415853"
+        ]
+    }
+]

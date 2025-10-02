@@ -1,0 +1,67 @@
+[
+    {
+        "nome": "Renato Kayzer",
+        "time": "Vitória",
+        "url": "https://www.sofascore.com/pt/football/player/renato-kayzer/814723#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/renato-kayzer/814723",
+        "partidas_ids": [
+            "13472755",
+            "13472738",
+            "13472721",
+            "13472699",
+            "13472668"
+        ]
+    },
+    {
+        "nome": "Erick",
+        "time": "Vitória",
+        "url": "https://www.sofascore.com/pt/football/player/erick/895650#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/erick/895650",
+        "partidas_ids": [
+            "13472755",
+            "13472738",
+            "13472721",
+            "13472699",
+            "13472668"
+        ]
+    },
+    {
+        "nome": "Raúl Cáceres",
+        "time": "Vitória",
+        "url": "https://www.sofascore.com/pt/football/player/raul-caceres/122971#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/raul-caceres/122971",
+        "partidas_ids": [
+            "13472755",
+            "13472738",
+            "13472721",
+            "13472882",
+            "13472869"
+        ]
+    },
+    {
+        "nome": "Lucas Halter",
+        "time": "Vitória",
+        "url": "https://www.sofascore.com/pt/football/player/lucas-halter/905450#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/lucas-halter/905450",
+        "partidas_ids": [
+            "13472755",
+            "13472738",
+            "13472721",
+            "13472699",
+            "13472668"
+        ]
+    },
+    {
+        "nome": "Gabriel Baralhas",
+        "time": "Vitória",
+        "url": "https://www.sofascore.com/pt/football/player/gabriel-baralhas/922575#tab:season",
+        "url_principal": "https://www.sofascore.com/pt/football/player/gabriel-baralhas/922575",
+        "partidas_ids": [
+            "13472755",
+            "13472721",
+            "13472699",
+            "13472882",
+            "13472869"
+        ]
+    }
+]
